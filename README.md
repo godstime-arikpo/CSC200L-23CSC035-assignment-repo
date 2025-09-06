@@ -1,8 +1,8 @@
 # Student Registration System
 
 ## Student Info
-- *Name:* Ikwukong Benard Ubenaye
-- *Matric Number:* 23\CSC\134
+- *Name:* Godstime Eyong Arikpo
+- *Matric Number:* 23\CSC\035
 - *Course Code:* CSC 282 
 
 ## Assignment Title
@@ -63,4 +63,5 @@ This project is a simple PHP and MySQL web application for registering students.
 ![Student List](images/view_Page.png)
 
 ### Delete Confirmation
+
 ![Delete Confirmation](images/delete.png)
